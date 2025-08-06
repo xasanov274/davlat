@@ -1,0 +1,134 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY (dark by default) */
+body {
+  min-height: 100vh;
+  background: linear-gradient(to right, #1e293b, #334155);
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* LIGHT MODE CLASS */
+body.light {
+  background: linear-gradient(to right, #f1f5f9, #e2e8f0);
+  color: #1e293b;
+}
+
+/* HEADER STYLE */
+header {
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: inherit;
+}
+
+/* TOGGLE BUTTON */
+.dl {
+  background-color: #facc15;
+  color: #1e293b;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dl:hover {
+  background-color: #eab308;
+}
+
+/* BLOCK – CARD HOLDER */
+.block {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  width: 100%;
+}
+
+/* CARD STYLE */
+.block div {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  border-radius: 20px;
+  padding: 30px;
+  width: 90vw;
+  max-width: 500px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.light .block div {
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+/* CARD ELEMENTS */
+.block h2 {
+  font-size: 2rem;
+  color: #facc15;
+}
+
+body.light .block h2 {
+  color: #2563eb;
+}
+
+.block .img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 15px;
+  border: 3px solid #facc15;
+  object-fit: cover;
+}
+
+body.light .block .img {
+  border-color: #2563eb;
+}
+
+.block p {
+  font-size: 1.2rem;
+  word-break: break-word;
+}
+
+/* BACK BUTTON (CARD TAGIDA) */
+.back {
+  margin: 20px 0 40px 0;
+  background-color: #facc15;
+  color: #1e293b;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.back:hover {
+  background-color: #eab308;
+  transform: scale(1.05);
+}
